@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAIRkaufsBOOST – Inserat prüfen und neu starten | Ab 24,90 €</title>
-<meta name="description" content="Dein Inserat ist online, aber es passiert nichts? Prüf es kostenlos in zwei Minuten. Dann der Boost in drei Stufen: neuer Titel und Text ab 24,90 €, dazu Preisempfehlung, Strategie, Zielgruppen und Exposé mit Bildern für 69,90 €. Danach machst du allein weiter.">
+<meta name="description" content="Dein Inserat ist online, aber es passiert nichts? Prüf es kostenlos in zwei Minuten. Dann der Boost in drei Paketen: Text-Boost 24,90 €, Vermarktungs-Boost 49,90 € mit Preisempfehlung, Strategie und 30-Tage-Plan, Premium-Boost 79,90 € mit deiner eigenen kleinen Werbekampagne. Danach machst du allein weiter.">
 <link rel="canonical" href="https://www.fairkaufsboost.de/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FAIRkaufsBOOST – Dein Inserat ist online. Aber es passiert nichts.">
-<meta property="og:description" content="Kostenloser Inserat-Check in zwei Minuten. Der Boost ab 24,90 €: neuer Titel und Text, Preisempfehlung, Strategie, Zielgruppen, Exposé mit Bildern. Kein Abo, keine Provision.">
+<meta property="og:description" content="Kostenloser Inserat-Check in zwei Minuten. Der Boost ab 24,90 €: besseres Inserat, klare Strategie oder deine eigene Immobilien-Werbekampagne. Kein Abo, keine Provision.">
 <meta property="og:url" content="https://www.fairkaufsboost.de/">
 <meta property="og:image" content="https://www.fairkaufsboost.de/og-image.jpg">
 <meta property="og:locale" content="de_DE">
@@ -16,7 +16,7 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"FAIRkaufsBOOST","description":"Preisempfehlung, Vermarktungsstrategie, Zielkundenanalyse und ein neu aufbereitetes Exposé mit bearbeiteten Bildern für ein bestehendes Immobilieninserat.","brand":{"@type":"Organization","name":"FAIRkaufswerkstatt GmbH"},"offers":{"@type":"AggregateOffer","lowPrice":"24.90","highPrice":"129.90","priceCurrency":"EUR","offerCount":"3","availability":"https://schema.org/InStock","url":"https://www.fairkaufsboost.de/#boost"}}
+{"@context":"https://schema.org","@type":"Product","name":"FAIRkaufsBOOST","description":"Drei Pakete für ein bestehendes Immobilieninserat: Text-Boost (neuer Titel und Text, Inseratsanalyse), Vermarktungs-Boost (Preisempfehlung, Strategie, Zielgruppen, Exposé, Besichtigungsleitfaden, 30-Tage-Plan) und Premium-Boost (dazu Flyer mit QR-Code, Social-Media-Paket und Immobilien-Reel).","brand":{"@type":"Organization","name":"FAIRkaufswerkstatt GmbH"},"offers":{"@type":"AggregateOffer","lowPrice":"24.90","highPrice":"79.90","priceCurrency":"EUR","offerCount":"3","availability":"https://schema.org/InStock","url":"https://www.fairkaufsboost.de/#boost"}}
 </script>
 <style>
 /* ============================================================
@@ -1156,10 +1156,31 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 .boostcard.stufe{position:static;padding:28px 26px 26px;display:flex;flex-direction:column}
 .boostcard.stufe .inkl{flex:1}
 .boostcard.stufe .preis{font-size:46px}
+.boostcard .claim{margin-top:14px;font-size:16px;font-weight:600;letter-spacing:-.015em;line-height:1.35}
 .boostcard.stufe.top{border-color:var(--tint);box-shadow:0 18px 44px rgba(47,111,102,.14)}
 .boostcard .badge{position:absolute;top:-13px;left:26px;background:var(--marker);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;padding:5px 12px;border-radius:999px}
 .boostcard.stufe{position:relative}
 .head-klein{margin-top:56px;margin-bottom:22px}
+.neu-g{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ccard.neu{display:flex;flex-direction:column;gap:12px}
+.ccard.neu.breit{grid-column:1/-1}
+.ccard.neu .tag{align-self:flex-start;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tint);background:var(--sage-soft);padding:5px 10px;border-radius:999px}
+.ccard.neu h3{margin:0}
+.ccard.neu p{margin:0;color:var(--ink-2);font-size:15px;line-height:1.55}
+.ccard.neu .liste{margin:0;padding-left:18px;color:var(--ink-2);font-size:14.5px;line-height:1.5;display:grid;gap:4px}
+.ccard.neu .steps{margin-top:4px}
+.ccard.neu .klein{font-size:12.5px;color:var(--ink-3)}
+.score{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:6px}
+.score div{background:var(--paper);border:1px solid var(--line);border-radius:var(--rl);padding:16px 18px}
+.score div.gut{background:var(--sage-soft);border-color:transparent}
+.score span{display:block;font-size:12.5px;color:var(--ink-2);margin-bottom:4px}
+.score b{font-family:var(--display);font-size:40px;line-height:1;letter-spacing:-.03em}
+.score b small{font-size:16px;color:var(--ink-3);font-weight:500;margin-left:2px}
+.score .pfeil{background:none;border:0;padding:0;font-size:22px;color:var(--tint);text-align:center}
+.formate{width:100%;border-collapse:collapse;font-size:14.5px}
+.formate td{padding:10px 0;border-top:1px solid var(--line);vertical-align:top}
+.formate td:first-child{font-weight:600;width:40%;padding-right:14px}
+.formate td:last-child{color:var(--ink-2)}
 .head-klein .h3{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.025em}
 .feat-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .stufenwahl{display:grid;gap:10px;margin:18px 0 22px}
@@ -1221,6 +1242,7 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 @media (max-width:980px){
   .ba-grid{grid-template-columns:1fr 1fr}
   .stufen{grid-template-columns:1fr}
+  .neu-g{grid-template-columns:1fr}
   .feat-4{grid-template-columns:1fr 1fr}
   .ablauf-g{grid-template-columns:1fr}
   .weiter{grid-template-columns:1fr;padding:40px 24px}
@@ -1228,6 +1250,8 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 @media (max-width:640px){
   .check .fg,.bestell .fg{grid-template-columns:1fr}
   .feat-4{grid-template-columns:1fr}
+  .score{grid-template-columns:1fr}
+  .score .pfeil{transform:rotate(90deg)}
   .ba-grid,.textpaar{grid-template-columns:1fr}
   .boostcard{padding:26px 20px}
   .boostcard .preis{font-size:54px}
@@ -1259,7 +1283,7 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
     <div>
       <p class="eyebrow">Für Inserate, die schon online sind</p>
       <h1>Dein Inserat ist online. <span class="soft">Aber es passiert nichts.</span></h1>
-      <p class="lead">Prüf dein Inserat kostenlos, in zwei Minuten, direkt hier. Und wenn du willst, holst du dir den Boost: neuer Titel und Text ab 24,90&nbsp;€, dazu Preisempfehlung, Strategie, Zielgruppen und ein neues Exposé mit bearbeiteten Bildern für 69,90&nbsp;€. Danach machst du allein weiter.</p>
+      <p class="lead">Prüf dein Inserat kostenlos, in zwei Minuten, direkt hier. Und wenn du willst, holst du dir den Boost: ein besseres Inserat ab 24,90&nbsp;€, eine klare Strategie für 49,90&nbsp;€ oder deine eigene kleine Werbekampagne für 79,90&nbsp;€. Danach machst du allein weiter.</p>
       <div class="hero-cta">
         <a class="btn btn-p" href="#check">Inserat jetzt prüfen</a>
         <a class="btn btn-s" href="#boost">Der Boost ab 24,90&nbsp;€</a>
@@ -1297,7 +1321,7 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 
   <div class="wrap">
     <div class="zahlen" data-reihe>
-      <div class="zahl"><b><span data-zahl="24.9" data-stellen="2" data-ende="2">24,90</span> €</b><strong>Einmal zahlen. Drei Stufen.</strong><span>Neuer Titel und Text ab 24,90 €, Preis, Strategie, Zielgruppen und Exposé mit Bildern für 69,90 €. Inklusive 19 % MwSt., kein Abo.</span></div>
+      <div class="zahl"><b><span data-zahl="24.9" data-stellen="2" data-ende="2">24,90</span> €</b><strong>Einmal zahlen. Drei Pakete.</strong><span>Optimieren für 24,90 €, strategisch vermarkten für 49,90 €, professionell werben für 79,90 €. Inklusive 19 % MwSt., kein Abo.</span></div>
       <div class="zahl"><b><span data-zahl="2">2</span> <span class="einheit">Min</span></b><strong>Check kostenlos. Ergebnis sofort.</strong><span>Titel und Text einfügen, drei Punkte lesen. Ohne Anmeldung, ohne Rückruf, ohne Wartezeit.</span></div>
       <div class="zahl"><b><span data-zahl="0" data-von="3.57" data-stellen="2">0</span> <span class="einheit">%</span></b><strong>Null Provision. Kein Makler.</strong><span>Du vermarktest weiter privat und behältst Preis und Entscheidung. Auch dein Käufer zahlt nichts.</span></div>
       <div class="zahl"><b><span data-zahl="24">24</span> <span class="einheit">h</span></b><strong>Spätestens am nächsten Werktag.</strong><span>Nach Zahlungseingang bauen wir deinen Boost. Meist hast du ihn deutlich schneller.</span></div>
@@ -1379,35 +1403,38 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Der Boost</p>
-      <h2 class="h2">Drei Stufen. <span class="soft">Ab 24,90&nbsp;€.</span></h2>
-      <p class="sub">Einmal zahlen, kein Abo. Du nimmst die Stufe, die zu deinem Inserat passt. Danach machst du allein weiter, mit allem, was du dafür brauchst.</p>
+      <h2 class="h2">Drei Pakete. <span class="soft">Ab 24,90&nbsp;€.</span></h2>
+      <p class="sub">Optimieren, strategisch vermarkten oder professionell werben. Einmal zahlen, kein Abo. Danach machst du allein weiter, mit allem, was du dafür brauchst.</p>
     </div>
     <div class="stufen">
       <div class="boostcard stufe" id="text">
-        <div class="lbl">Text-Boost</div>
+        <div class="lbl">Text-Boost · Optimieren</div>
         <div class="preis">24,90 €<small>einmalig · inkl. 19 % MwSt.</small></div>
-        <ul class="inkl"><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Neuer Titel, der neugierig macht</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Neuer Inseratstext, der verkauft statt aufzählt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Textblöcke für Kleinanzeigen, ImmoScout24, Immowelt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dein Titelbild bearbeitet: hell, gerade, aufgeräumt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Die drei Bremsen aus dem Check, konkret gelöst</li></ul>
+        <p class="claim">Aus deinem Inserat wird ein Verkaufsargument.</p>
+        <ul class="inkl"><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Neuer Titel, der neugierig macht</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Neuer Inseratstext, der verkauft statt aufzählt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Textblöcke für Kleinanzeigen, ImmoScout24, Immowelt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dein Titelbild bearbeitet: hell, gerade, aufgeräumt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Vorher-Nachher-Inseratsanalyse mit Punktestand</li></ul>
         <a class="btn btn-s" href="#bestellen" data-stufe="text">Text-Boost bestellen</a>
-        <p class="klein">Für den Einstieg. Tut nicht weh, wirkt sofort.</p>
+        <p class="klein">Für alle, die mehr aus ihrem bestehenden Inserat machen wollen.</p>
       </div>
-      <div class="boostcard stufe top" id="boost"><span class="badge">Am häufigsten gewählt</span>
-        <div class="lbl">Boost</div>
-        <div class="preis">69,90 €<small>einmalig · inkl. 19 % MwSt.</small></div>
-        <ul class="inkl"><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Alles aus dem Text-Boost</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Preisempfehlung mit Spanne und Startpreis</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Vermarktungsstrategie mit Zeitpunkt und Portalwahl</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Zielgruppen mit passender Ansprache</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Exposé als PDF zum Weitergeben</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Bis 15 Fotos bearbeitet</li></ul>
-        <a class="btn btn-p" href="#bestellen" data-stufe="boost">Boost bestellen</a>
-        <p class="klein">Der komplette Neustart. Alles, was dein Inserat braucht.</p>
+      <div class="boostcard stufe top" id="vermarktung"><span class="badge">Am häufigsten gewählt</span>
+        <div class="lbl">Vermarktungs-Boost · Strategisch</div>
+        <div class="preis">49,90 €<small>einmalig · inkl. 19 % MwSt.</small></div>
+        <p class="claim">Nicht einfach inserieren. Gezielt vermarkten.</p>
+        <ul class="inkl"><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Alles aus dem Text-Boost</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Preisempfehlung mit Spanne und Startpreis</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Vermarktungsstrategie und Zielgruppen</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Exposé als PDF, bis 15 Fotos bearbeitet</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Individueller Besichtigungsleitfaden</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dein 30-Tage-Vermarktungsplan</li></ul>
+        <a class="btn btn-p" href="#bestellen" data-stufe="vermarktung">Vermarktungs-Boost bestellen</a>
+        <p class="klein">Für alle, die ihren Verkauf mit einer klaren Strategie angehen wollen.</p>
       </div>
-      <div class="boostcard stufe" id="gespraech">
-        <div class="lbl">Boost mit Gespräch</div>
-        <div class="preis">129,90 €<small>einmalig · inkl. 19 % MwSt.</small></div>
-        <ul class="inkl"><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Alles aus dem Boost</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>30 Minuten Gespräch per Video oder Telefon</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Preisempfehlung und Spanne gemeinsam festgelegt</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Deine Fragen zu Strategie und Neustart beantwortet</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Voll angerechnet, wenn du in die Werkbank wechselst</li></ul>
-        <a class="btn btn-s" href="#bestellen" data-stufe="gespraech">Mit Gespräch bestellen</a>
-        <p class="klein">Wenn du die Zahlen einmal mit jemandem durchgehen willst.</p>
+      <div class="boostcard stufe" id="premium">
+        <div class="lbl">Premium-Boost · Werben</div>
+        <div class="preis">79,90 €<small>einmalig · inkl. 19 % MwSt.</small></div>
+        <p class="claim">Vermarkte deine Immobilie wie ein Profi.</p>
+        <ul class="inkl"><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Alles aus dem Vermarktungs-Boost</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Immobilien-Flyer mit QR-Code, druckfertig</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Social-Media-Paket: Instagram, Facebook, WhatsApp</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Immobilien-Reel im Hochformat</li><li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Hashtags passend zu Immobilie und Region</li></ul>
+        <a class="btn btn-s" href="#bestellen" data-stufe="premium">Premium-Boost bestellen</a>
+        <p class="klein">Deine eigene kleine Immobilien-Werbekampagne. Für alle, die das volle Potenzial ausschöpfen wollen.</p>
       </div>
     </div>
     <div class="head head-klein">
-      <h3 class="h3">Das steckt im Boost</h3>
-      <p class="sub">Vier Teile, die zusammen den Neustart ausmachen. Im Text-Boost bekommst du den vierten Teil ohne Preis und Zielgruppen, im Boost alle vier.</p>
+      <h3 class="h3">Das steckt in jedem Vermarktungs-Boost</h3>
+      <p class="sub">Vier Teile, die zusammen den Neustart ausmachen. Der Text-Boost enthält den vierten Teil, Vermarktungs- und Premium-Boost alle vier.</p>
     </div>
     <div class="feat feat-4">
         <div class="f"><div class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 4 4 5-6"/></svg></div><h3>Preisempfehlung</h3><p>Vergleichsangebote aus deiner Umgebung, eine Preisspanne und ein empfohlener Startpreis. Dazu die ehrliche Einordnung deines aktuellen Preises: zu hoch, passt, oder Luft nach oben.</p></div>
@@ -1415,6 +1442,68 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
         <div class="f"><div class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Zielkundenanalyse</h3><p>Wer deine Immobilie wirklich kaufen wird, aus Umfeld und Objekt begründet. Zwei bis drei Zielgruppen, und für jede die passende Ansprache für Titel und ersten Absatz.</p></div>
         <div class="f"><div class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></div><h3>Exposé neu, mit Bildern</h3><p>Neuer Titel, neuer Text, ein Exposé als PDF und fertige Textblöcke für Kleinanzeigen, ImmoScout24 und Immowelt mit dem passenden Zeichenlimit. Bis 15 deiner Fotos bearbeitet: hell, gerade, aufgeräumt.</p></div>
     </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIE NEUEN LEISTUNGEN ============ -->
+<section class="s" id="leistungen">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Was dazukommt</p>
+      <h2 class="h2">Fünf Leistungen, <span class="soft">die den Unterschied machen.</span></h2>
+      <p class="sub">Alles aus deinen Angaben, deinen Fotos und unseren Vorlagen gebaut. Individuell für deine Immobilie, nicht von der Stange.</p>
+    </div>
+    <div class="neu-g">
+      <div class="ccard neu">
+        <span class="tag">Alle Pakete</span>
+        <h3>Vorher-Nachher-Inseratsanalyse</h3>
+        <p>Du siehst schwarz auf weiß, was sich durch den Boost verbessert hat: Titel, Text, erstes Foto, Vollständigkeit, Ansprache. Transparent und greifbar.</p>
+        <div class="score">
+          <div><span>Vor dem Boost</span><b>48<small>/100</small></b></div>
+          <div class="pfeil" aria-hidden="true">⟶</div>
+          <div class="gut"><span>Nach dem Boost</span><b>91<small>/100</small></b></div>
+        </div>
+        <p class="klein">Beispielwerte zur Inseratsqualität, kein Versprechen über den Verkauf.</p>
+      </div>
+      <div class="ccard neu">
+        <span class="tag">Ab Vermarktungs-Boost</span>
+        <h3>Individueller Besichtigungsleitfaden</h3>
+        <p>Kein Standard-PDF, sondern auf deine Immobilie zugeschnitten:</p>
+        <ul class="liste">
+          <li>Checkliste zur Vorbereitung der Immobilie</li><li>Empfohlener Ablauf der Besichtigung</li><li>Die wichtigsten Verkaufsargumente deiner Immobilie</li><li>Erwartbare kritische Käuferfragen mit Antwortvorschlägen</li><li>Fragen zur Qualifizierung der Interessenten</li><li>Feedbackbogen und Vorlage für die Nachricht danach</li>
+        </ul>
+      </div>
+      <div class="ccard neu">
+        <span class="tag">Ab Vermarktungs-Boost</span>
+        <h3>Dein 30-Tage-Vermarktungsplan</h3>
+        <p>Eine klare Strategie statt loser Empfehlungen, abgestimmt auf Immobilie, bisherige Laufzeit, Preis und dein Ziel.</p>
+        <ul class="steps">
+          <li><i>1</i><div><b>Woche 1 · Professioneller Neustart</b><span>Inserat optimieren, Fotos tauschen, Preis positionieren, Veröffentlichung vorbereiten.</span></div></li>
+          <li><i>2</i><div><b>Woche 2 · Reichweite aufbauen</b><span>Weitere Kanäle nutzen, Anfragen beantworten, erste Resonanz auswerten.</span></div></li>
+          <li><i>3</i><div><b>Woche 3 · Interessenten gewinnen</b><span>Besichtigungen durchführen, Rückmeldungen sammeln, offene Fragen klären.</span></div></li>
+          <li><i>4</i><div><b>Woche 4 · Ergebnisse bewerten</b><span>Vermarktungserfolg prüfen, Kaufangebote bewerten, Strategie nachschärfen.</span></div></li>
+        </ul>
+      </div>
+      <div class="ccard neu">
+        <span class="tag">Premium-Boost</span>
+        <h3>Immobilien-Flyer mit QR-Code</h3>
+        <p>Druckfertiges PDF mit Foto, Eckdaten, Kaufpreis, Verkaufsargumenten, deinen Kontaktdaten und einem QR-Code zu deinem Inserat. Für den Bekanntenkreis, das schwarze Brett, die Nachbarschaft oder zum Weiterleiten.</p>
+      </div>
+      <div class="ccard neu breit">
+        <span class="tag">Premium-Boost</span>
+        <h3>Social-Media-Vermarktungspaket</h3>
+        <p>Keine Textideen, sondern fertige Werbemittel, die du direkt posten und verschicken kannst.</p>
+        <table class="formate">
+          <tr><td>Instagram-Beitrag</td><td>1 fertige Grafik mit Begleittext</td></tr>
+          <tr><td>Instagram-Story</td><td>3 Grafiken im Hochformat</td></tr>
+          <tr><td>Facebook</td><td>1 Immobiliengrafik mit Verkaufstext</td></tr>
+          <tr><td>WhatsApp-Status</td><td>2 fertige Grafiken</td></tr>
+          <tr><td>WhatsApp-Nachricht</td><td>Weiterleitbarer Immobilientext</td></tr>
+          <tr><td>Immobilien-Reel</td><td>Video im Hochformat aus deinen Fotos</td></tr>
+          <tr><td>Hashtags</td><td>Passend zu Immobilie und Region</td></tr>
+        </table>
+      </div>
     </div>
   </div>
 </section>
@@ -1431,19 +1520,23 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
         <h3>Vom Inserat zum Neustart</h3>
         <ul class="steps">
           <li><i>1</i><div><b>Du gibst dein Inserat ein</b><span>Link zum Inserat, Adresse, Eckdaten, aktueller Preis. Die Fotos nehmen wir aus deinem Inserat, du musst nichts hochladen. Zehn Minuten.</span></div></li>
-          <li><i>2</i><div><b>Wir bauen deinen Boost</b><span>Titel, Text und Bilder entstehen aus deinen Angaben, je nach Stufe dazu Vergleich, Strategie und Zielgruppen. Du bekommst eine Mail mit dem Download, spätestens am nächsten Werktag.</span></div></li>
+          <li><i>2</i><div><b>Wir bauen deinen Boost</b><span>Titel, Text und Bilder entstehen aus deinen Angaben, je nach Paket dazu Preis, Strategie, Leitfaden, Plan, Flyer und Werbemittel. Du bekommst eine Mail mit dem Download, spätestens am nächsten Werktag.</span></div></li>
           <li><i>3</i><div><b>Du fügst ein und startest neu</b><span>Die Textblöcke passen in jedes Portal. Erstes Foto tauschen, Titel ersetzen, Preis anpassen, wenn du willst. Fertig.</span></div></li>
         </ul>
       </div>
       <div class="ccard">
         <h3>Das bekommst du als Dateien</h3>
-        <p class="hint">Was in deiner Stufe drin ist, steht dabei.</p>
+        <p class="hint">Was in deinem Paket drin ist, steht dabei.</p>
         <ul class="dateien">
-          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 4 4 5-6"/></svg></span><div><b>Preisempfehlung</b><span>Vergleich, Spanne, Startpreis, Einordnung · ab Boost</span></div><span class="typ">PDF</span></li>
-          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div><b>Strategie und Zielgruppen</b><span>Preisstrategie, Portale, Zeitpunkt, Ansprache · ab Boost</span></div><span class="typ">PDF</span></li>
-          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></span><div><b>Exposé</b><span>Titel, Text, Eckdaten, Bilder, zum Weitergeben · ab Boost</span></div><span class="typ">PDF</span></li>
-          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></span><div><b>Titel, Text, Textblöcke je Portal</b><span>Kleinanzeigen, ImmoScout24, Immowelt, zum Einfügen · alle Stufen</span></div><span class="typ">TXT</span></li>
-          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 15 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg></span><div><b>Fotos bearbeitet</b><span>Hell, gerade, aufgeräumt, in Portalgröße · Titelbild im Text-Boost, bis 15 ab Boost</span></div><span class="typ">JPG</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 4 4 5-6"/></svg></span><div><b>Preisempfehlung</b><span>Vergleich, Spanne, Startpreis, Einordnung · ab Vermarktungs-Boost</span></div><span class="typ">PDF</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div><b>Strategie und Zielgruppen</b><span>Preisstrategie, Portale, Zeitpunkt, Ansprache · ab Vermarktungs-Boost</span></div><span class="typ">PDF</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></span><div><b>Exposé</b><span>Titel, Text, Eckdaten, Bilder, zum Weitergeben · ab Vermarktungs-Boost</span></div><span class="typ">PDF</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></span><div><b>Titel, Text, Textblöcke je Portal</b><span>Kleinanzeigen, ImmoScout24, Immowelt, zum Einfügen · alle Pakete</span></div><span class="typ">TXT</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 15 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg></span><div><b>Fotos bearbeitet</b><span>Hell, gerade, aufgeräumt, in Portalgröße · Titelbild im Text-Boost, bis 15 ab Vermarktungs-Boost</span></div><span class="typ">JPG</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></svg></span><div><b>Inseratsanalyse vorher/nachher</b><span>Punktestand und was sich verbessert hat · alle Pakete</span></div><span class="typ">PDF</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>Besichtigungsleitfaden und 30-Tage-Plan</b><span>Auf deine Immobilie zugeschnitten · ab Vermarktungs-Boost</span></div><span class="typ">PDF</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg></span><div><b>Flyer mit QR-Code</b><span>Druckfertig, A4 und A5 · Premium-Boost</span></div><span class="typ">PDF</span></li>
+          <li><span class="ico"><svg class="sym" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m10 8 5 3-5 3z"/><path d="M8 21h8"/></svg></span><div><b>Social-Media-Paket und Reel</b><span>Grafiken, Texte, Hashtags, Video im Hochformat · Premium-Boost</span></div><span class="typ">ZIP</span></li>
         </ul>
       </div>
     </div>
@@ -1457,13 +1550,13 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
       <div>
         <p class="eyebrow">Und wenn du nicht allein weitermachen willst?</p>
         <h2>Dann gibt es die Werkbank. <span class="soft">Dein Boost wird angerechnet.</span></h2>
-        <p class="sub">Inserate auf drei Portalen über unseren Zugang, Exposé mit eigener Landingpage und ein Dashboard, das Anfragen, Termine und Unterlagen für dich erledigt. Du triffst nur noch Entscheidungen. Jede Boost-Stufe wird voll angerechnet.</p>
+        <p class="sub">Inserate auf drei Portalen über unseren Zugang, Exposé mit eigener Landingpage und ein Dashboard, das Anfragen, Termine und Unterlagen für dich erledigt. Du triffst nur noch Entscheidungen. Jedes Boost-Paket wird voll angerechnet.</p>
         <div class="hero-cta"><a class="btn btn-p" href="https://www.fairkaufswerkstatt.de/werkbank/">Zur Werkbank</a><a class="btn btn-s" href="https://www.fairkaufswerkstatt.de/eigentuemerdashboard/">Dashboard ansehen</a></div>
       </div>
       <div class="rechnung" aria-label="Rechenbeispiel">
         <div><span>Werkbank, Festpreis</span><b>199,00 €</b></div>
-        <div><span>Dein Boost, angerechnet</span><b>− 69,90 €</b></div>
-        <div><span>Du zahlst für den Umstieg</span><b>129,10 €</b></div>
+        <div><span>Dein Vermarktungs-Boost, angerechnet</span><b>− 49,90 €</b></div>
+        <div><span>Du zahlst für den Umstieg</span><b>149,10 €</b></div>
       </div>
     </div>
   </div>
@@ -1504,11 +1597,11 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
       <p class="sub">Was Eigentümer uns vor dem Boost fragen.</p>
     </div>
     <div class="faq">
-      <details><summary>Welche Stufe passt zu mir?</summary><div class="a">Wenn dein Preis passt und nur Titel, Text und erstes Foto schwach sind, reicht der Text-Boost für 24,90 €. Wenn du nicht weißt, ob der Preis stimmt, oder wenn das Inserat seit Monaten steht, nimm den Boost für 69,90 €: Da kommen Preisempfehlung, Strategie, Zielgruppen, Exposé und alle Bilder dazu. Das Gespräch für 129,90 € ist für alle, die die Zahlen einmal mit jemandem durchgehen wollen.</div></details>
+      <details><summary>Welches Paket passt zu mir?</summary><div class="a">Wenn dein Preis passt und nur Titel, Text und erstes Foto schwach sind, reicht der Text-Boost für 24,90 €. Wenn du nicht weißt, ob der Preis stimmt, oder wenn das Inserat seit Monaten steht, nimm den Vermarktungs-Boost für 49,90 €: Da kommen Preisempfehlung, Strategie, Zielgruppen, Exposé, Besichtigungsleitfaden und dein 30-Tage-Plan dazu. Der Premium-Boost für 79,90 € ist deine eigene kleine Werbekampagne mit Flyer, Social-Media-Paket und Reel, wenn du über die Portale hinaus sichtbar sein willst.</div></details>
       <details><summary>Muss ich mein bestehendes Inserat löschen?</summary><div class="a">Nein. Du bekommst neue Inhalte und fügst sie in dein Inserat ein. Ob du das alte Inserat beendest und die Immobilie neu einstellst, steht in deiner Strategie. Meist liegt genau darin der größte Effekt, weil Portale neue Inserate zuerst zeigen.</div></details>
       <details><summary>Woher kommen Preisempfehlung und Vergleiche?</summary><div class="a">Aus Vergleichsangeboten im Umkreis deiner Immobilie, aus Umfeld- und Zensusdaten und aus deinen Eckdaten. Wo die Datenlage in deiner Region dünn ist, wird die Spanne breiter, und das Dokument sagt dir das offen. Es ist eine Markteinschätzung für deine Vermarktung, kein Gutachten.</div></details>
       <details><summary>Was ist, wenn das Problem am Preis liegt?</summary><div class="a">Dann steht das drin. Wir schönen nichts. Eine weitere Preissenkung ist selten der erste richtige Schritt, aber wenn der Preis der Kern des Problems ist, gehört das zur Empfehlung. Du entscheidest, was du daraus machst.</div></details>
-      <details><summary>Werde ich damit Kunde eines Maklers, und kommt noch etwas dazu?</summary><div class="a">Nein und nein. Du vermarktest weiter privat und behältst Preis, Käuferwahl und jede Entscheidung. Kein Alleinauftrag, keine Provision, auch nicht für deinen Käufer. Der Preis deiner Stufe ist der ganze Preis, inklusive 19 % MwSt., einmalig, ohne Abo und ohne Verlängerung.</div></details>
+      <details><summary>Werde ich damit Kunde eines Maklers, und kommt noch etwas dazu?</summary><div class="a">Nein und nein. Du vermarktest weiter privat und behältst Preis, Käuferwahl und jede Entscheidung. Kein Alleinauftrag, keine Provision, auch nicht für deinen Käufer. Der Preis deines Pakets ist der ganze Preis, inklusive 19 % MwSt., einmalig, ohne Abo und ohne Verlängerung.</div></details>
       <details><summary>Wie schnell habe ich den Boost?</summary><div class="a">Den kostenlosen Check sofort, direkt hier auf der Seite. Den Boost spätestens am nächsten Werktag nach Zahlungseingang, meist deutlich schneller. Wer vormittags bestellt, hat ihn oft am selben Tag.</div></details>
       <details><summary>Kann ich den Boost widerrufen?</summary><div class="a">Ja, bis wir mit der Arbeit begonnen haben. Weil du den Boost schnell haben willst, stimmst du bei der Bestellung zu, dass wir sofort anfangen. Mit der vollständigen Lieferung erlischt das Widerrufsrecht. Bis dahin reicht eine kurze Mail.</div></details>
     </div>
@@ -1521,14 +1614,14 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
     <div class="head">
       <p class="eyebrow">Bestellen</p>
       <h2 class="h2">Dein Boost. <span class="soft">In zehn Minuten eingegeben.</span></h2>
-      <p class="sub">Du wählst deine Stufe, gibst uns dein Inserat und die Eckdaten, wir bauen den Rest. Die Fotos nehmen wir aus deinem Inserat.</p>
+      <p class="sub">Du wählst dein Paket, gibst uns dein Inserat und die Eckdaten, wir bauen den Rest. Die Fotos nehmen wir aus deinem Inserat.</p>
     </div>
     <div class="contact">
       <div class="ccard">
         <h3>So geht es nach der Bestellung weiter</h3>
         <ul class="steps">
-          <li><i>1</i><div><b>Du bekommst eine Bestätigung</b><span>Per Mail, mit dem Zahlungslink über deine Stufe.</span></div></li>
-          <li><i>2</i><div><b>Wir bauen deinen Boost</b><span>Nach Zahlungseingang. Titel, Text und Bilder, je nach Stufe Preis, Strategie, Zielgruppen und Exposé. Beim Gespräch melden wir uns für den Termin.</span></div></li>
+          <li><i>1</i><div><b>Du bekommst eine Bestätigung</b><span>Per Mail, mit dem Zahlungslink über dein Paket.</span></div></li>
+          <li><i>2</i><div><b>Wir bauen deinen Boost</b><span>Nach Zahlungseingang. Titel, Text und Bilder, je nach Paket Preis, Strategie, Leitfaden, Plan, Flyer und Werbemittel.</span></div></li>
           <li><i>3</i><div><b>Du bekommst den Download</b><span>Spätestens am nächsten Werktag, meist deutlich schneller.</span></div></li>
         </ul>
         <div class="direkt">
@@ -1543,11 +1636,11 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
       </div>
       <form id="bestellForm" class="formcard bestell" novalidate action="https://formspree.io/f/xrpgkvao" method="POST">
         <h3>FAIRkaufsBOOST bestellen</h3>
-        <p class="hint">Erst die Stufe, dann die Eckdaten. Alle Felder mit Stern brauchen wir für Vergleich und Exposé.</p>
-        <div class="stufenwahl" role="radiogroup" aria-label="Stufe wählen">
-          <label><input type="radio" name="stufe" value="text" data-preis="24,90" data-name="Text-Boost"><span><b>Text-Boost</b><small>Titel, Text, Textblöcke, Titelbild</small></span><em>24,90 €</em></label>
-          <label><input type="radio" name="stufe" value="boost" data-preis="69,90" data-name="Boost" checked><span><b>Boost</b><small>Dazu Preis, Strategie, Zielgruppen, Exposé, 15 Fotos</small></span><em>69,90 €</em></label>
-          <label><input type="radio" name="stufe" value="gespraech" data-preis="129,90" data-name="Boost mit Gespräch"><span><b>Boost mit Gespräch</b><small>Dazu 30 Minuten per Video oder Telefon</small></span><em>129,90 €</em></label>
+        <p class="hint">Erst das Paket, dann die Eckdaten. Alle Felder mit Stern brauchen wir für Vergleich und Exposé.</p>
+        <div class="stufenwahl" role="radiogroup" aria-label="Paket wählen">
+          <label><input type="radio" name="stufe" value="text" data-preis="24,90" data-name="Text-Boost"><span><b>Text-Boost</b><small>Titel, Text, Textblöcke, Titelbild, Inseratsanalyse</small></span><em>24,90 €</em></label>
+          <label><input type="radio" name="stufe" value="vermarktung" data-preis="49,90" data-name="Vermarktungs-Boost" checked><span><b>Vermarktungs-Boost</b><small>Dazu Preis, Strategie, Exposé, Leitfaden, 30-Tage-Plan</small></span><em>49,90 €</em></label>
+          <label><input type="radio" name="stufe" value="premium" data-preis="79,90" data-name="Premium-Boost"><span><b>Premium-Boost</b><small>Dazu Flyer mit QR-Code, Social-Media-Paket, Reel</small></span><em>79,90 €</em></label>
         </div>
         <div class="fg">
           <div class="fld full"><label for="bLink">Link zu deinem Inserat *</label><input class="in" id="bLink" name="inserat_link" type="url" required placeholder="https://…"></div>
@@ -1561,12 +1654,12 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
           <div class="fld"><label for="bPreis">Aktueller Angebotspreis *</label><input class="in" id="bPreis" name="preis" inputmode="numeric" required placeholder="z. B. 450.000"></div>
           <div class="fld"><label for="bOnline">Online seit</label><select class="in" id="bOnline" name="online_seit"><option>Weniger als 4 Wochen</option><option>1 bis 3 Monate</option><option>3 bis 6 Monate</option><option>Länger als 6 Monate</option></select></div>
           <div class="fld full"><label for="bMsg">Was dich stört, optional</label><textarea class="in" id="bMsg" name="nachricht" placeholder="Zu wenige Anfragen, die falschen Interessenten, Besichtigungen ohne Rückmeldung …"></textarea></div>
-          <input type="hidden" name="produkt" id="bProdukt" value="FAIRkaufsBOOST Boost · 69,90 € inkl. MwSt.">
-          <input type="hidden" name="_subject" id="bBetreff" value="Bestellung FAIRkaufsBOOST: Boost (69,90 €)">
+          <input type="hidden" name="produkt" id="bProdukt" value="FAIRkaufsBOOST Vermarktungs-Boost · 49,90 € inkl. MwSt.">
+          <input type="hidden" name="_subject" id="bBetreff" value="Bestellung FAIRkaufsBOOST: Vermarktungs-Boost (49,90 €)">
         </div>
-        <label class="haken"><input type="checkbox" name="agb" value="ja" required><span>Ich bestelle den FAIRkaufsBOOST <b id="hakStufe">Boost zum Festpreis von 69,90 €</b> inkl. 19 % MwSt. und akzeptiere die <a href="https://fairkaufswerkstatt.de/agb/" target="_blank" rel="noopener">AGB</a>.</span></label>
+        <label class="haken"><input type="checkbox" name="agb" value="ja" required><span>Ich bestelle den FAIRkaufsBOOST <b id="hakStufe">Vermarktungs-Boost zum Festpreis von 49,90 €</b> inkl. 19 % MwSt. und akzeptiere die <a href="https://fairkaufswerkstatt.de/agb/" target="_blank" rel="noopener">AGB</a>.</span></label>
         <label class="haken"><input type="checkbox" name="widerruf_verzicht" value="ja" required><span>Ich möchte, dass ihr sofort anfangt, und weiß, dass mein Widerrufsrecht mit der vollständigen Lieferung erlischt.</span></label>
-        <div class="summe"><span id="summeStufe">Boost, einmalig</span><b id="summeBetrag">69,90 €</b></div>
+        <div class="summe"><span id="summeStufe">Vermarktungs-Boost, einmalig</span><b id="summeBetrag">49,90 €</b></div>
         <button class="btn btn-p" type="submit">Zahlungspflichtig bestellen</button>
         <p class="legal">Mit dem Absenden stimmst du der Verarbeitung deiner Angaben zur Bearbeitung deiner Bestellung zu. Mehr in der <a href="https://fairkaufswerkstatt.de/datenschutz/" style="text-decoration:underline">Datenschutzerklärung</a>.</p>
         <div class="ok"><div class="kreis">✓</div><h3>Danke, deine Bestellung ist da.</h3><p>Du bekommst gleich eine Mail mit dem Zahlungslink. Sobald der Betrag eingegangen ist, bauen wir deinen Boost.</p></div>
