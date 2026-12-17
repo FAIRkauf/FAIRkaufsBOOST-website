@@ -1151,6 +1151,36 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 .tp p{font-size:15px;line-height:1.55;color:var(--ink-2);margin-top:8px}
 .tp.alt h4,.tp.alt p{color:var(--ink-3)}
 
+/* Fünf Leistungen: Zeilen wie die sieben Phasen der Werkstattseite, Bild wischt beim Scrollen herein */
+.lz .head{margin-bottom:0}
+.lz .zeile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;max-width:1060px;margin:0 auto;padding-top:96px}
+.lz .zeile.um .text{order:2}
+.lz .nr{font-size:13px;font-weight:600;color:var(--tint);text-transform:uppercase;letter-spacing:.09em;font-variant-numeric:tabular-nums}
+.lz .zeile .text h3{font-size:clamp(27px,2.6vw,36px);line-height:1.12;letter-spacing:-.03em;font-weight:700;margin-top:14px;text-wrap:balance}
+.lz .zeile .text > p:not(.nr){font-size:17px;line-height:1.55;color:var(--ink-2);margin-top:16px;text-wrap:pretty}
+.lz .punkte{margin-top:22px;display:grid;gap:11px;list-style:none;padding:0}
+.lz .punkte li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.45;color:var(--ink)}
+.lz .punkte .sym{color:var(--tint);margin-top:3px;flex:none}
+.lz .el{position:relative;margin:0}
+.lz .buehne{background:var(--sage-soft);border-radius:22px;padding:28px}
+.lz .innen img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 22px 48px -18px rgba(20,40,38,.34)}
+.lz figcaption{font-size:12.5px;color:var(--ink-3);text-align:center;margin-top:14px;line-height:1.5}
+.lz .dia-innen{display:grid}
+.lz .dia-folie{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity 1.2s cubic-bezier(.45,0,.55,1),visibility 0s linear 1.2s}
+.lz .dia-folie.an{z-index:2;opacity:1;visibility:visible;transition:opacity 1.4s cubic-bezier(.45,0,.55,1),visibility 0s}
+.lz .dia-folie.geht{z-index:1;opacity:1;visibility:visible;transition:none}
+.lz .dia-folie img.social{aspect-ratio:4/5;height:auto;object-fit:cover;object-position:center}
+html.ruhig .lz .dia-folie{transition:none}
+html.js:not(.ruhig) .lz [data-wisch]{will-change:clip-path}
+html.js:not(.ruhig) .lz [data-wisch="links"]{clip-path:inset(0 100% 0 0 round 22px)}
+html.js:not(.ruhig) .lz [data-wisch="rechts"]{clip-path:inset(0 0 0 100% round 22px)}
+html.js:not(.ruhig) .lz [data-wisch] > .innen{transform:scale(1.06)}
+@media (max-width:980px){
+  .lz .zeile{grid-template-columns:1fr;gap:28px;padding-top:64px}
+  .lz .zeile.um .text{order:0}
+  .lz .buehne{padding:20px}
+}
+
 /* Boost: vier Teile + Preiskarte */
 .stufen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .boostcard.stufe{position:static;padding:28px 26px 26px;display:flex;flex-direction:column}
@@ -1161,22 +1191,6 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 .boostcard .badge{position:absolute;top:-13px;left:26px;background:var(--marker);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;padding:5px 12px;border-radius:999px}
 .boostcard.stufe{position:relative;top:auto}
 .head-klein{margin-top:56px;margin-bottom:22px}
-.neu-g{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.ccard.neu{display:flex;flex-direction:column;gap:12px}
-.ccard.neu.breit{grid-column:1/-1}
-.ccard.neu .tag{align-self:flex-start;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tint);background:var(--sage-soft);padding:5px 10px;border-radius:999px}
-.ccard.neu h3{margin:0}
-.ccard.neu p{margin:0;color:var(--ink-2);font-size:15px;line-height:1.55}
-.ccard.neu .liste{margin:0;padding-left:18px;color:var(--ink-2);font-size:14.5px;line-height:1.5;display:grid;gap:4px}
-.ccard.neu .steps{margin-top:4px}
-.ccard.neu .klein{font-size:12.5px;color:var(--ink-3)}
-.score{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:6px}
-.score div{background:var(--paper);border:1px solid var(--line);border-radius:var(--rl);padding:16px 18px}
-.score div.gut{background:var(--sage-soft);border-color:transparent}
-.score span{display:block;font-size:12.5px;color:var(--ink-2);margin-bottom:4px}
-.score b{font-family:var(--display);font-size:40px;line-height:1;letter-spacing:-.03em}
-.score b small{font-size:16px;color:var(--ink-3);font-weight:500;margin-left:2px}
-.score .pfeil{background:none;border:0;padding:0;font-size:22px;color:var(--tint);text-align:center}
 .formate{width:100%;border-collapse:collapse;font-size:14.5px}
 .formate td{padding:10px 0;border-top:1px solid var(--line);vertical-align:top}
 .formate td:first-child{font-weight:600;width:40%;padding-right:14px}
@@ -1242,7 +1256,6 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 @media (max-width:980px){
   .ba-grid{grid-template-columns:1fr 1fr}
   .stufen{grid-template-columns:1fr}
-  .neu-g{grid-template-columns:1fr}
   .feat-4{grid-template-columns:1fr 1fr}
   .ablauf-g{grid-template-columns:1fr}
   .weiter{grid-template-columns:1fr;padding:40px 24px}
@@ -1250,8 +1263,6 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
 @media (max-width:640px){
   .check .fg,.bestell .fg{grid-template-columns:1fr}
   .feat-4{grid-template-columns:1fr}
-  .score{grid-template-columns:1fr}
-  .score .pfeil{transform:rotate(90deg)}
   .ba-grid,.textpaar{grid-template-columns:1fr}
   .boostcard{padding:26px 20px}
   .boostcard .preis{font-size:54px}
@@ -1446,64 +1457,102 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
   </div>
 </section>
 
-<!-- ============ DIE NEUEN LEISTUNGEN ============ -->
-<section class="s" id="leistungen">
+<!-- ============ DIE FÜNF LEISTUNGEN: Zeilen wie die sieben Phasen der Werkstattseite, Beispiel = echte Ausgabe der Werkzeuge ============ -->
+<section class="s lz" id="leistungen">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Was dazukommt</p>
       <h2 class="h2">Fünf Leistungen, <span class="soft">die den Unterschied machen.</span></h2>
-      <p class="sub">Alles aus deinen Angaben, deinen Fotos und unseren Vorlagen gebaut. Individuell für deine Immobilie, nicht von der Stange.</p>
+      <p class="sub">Alles aus deinen Angaben, deinen Fotos und unseren Vorlagen gebaut. Individuell für deine Immobilie, nicht von der Stange. So sieht das am Beispiel eines Einfamilienhauses in Dreieich aus.</p>
     </div>
-    <div class="neu-g">
-      <div class="ccard neu">
-        <span class="tag">Alle Pakete</span>
+
+    <div class="zeile">
+      <div class="text" data-reihe>
+        <p class="nr">Leistung 1 von 5 · Alle Pakete</p>
         <h3>Vorher-Nachher-Inseratsanalyse</h3>
-        <p>Du siehst schwarz auf weiß, was sich durch den Boost verbessert hat: Titel, Text, erstes Foto, Vollständigkeit, Ansprache. Transparent und greifbar.</p>
-        <div class="score">
-          <div><span>Vor dem Boost</span><b>48<small>/100</small></b></div>
-          <div class="pfeil" aria-hidden="true">⟶</div>
-          <div class="gut"><span>Nach dem Boost</span><b>91<small>/100</small></b></div>
-        </div>
-        <p class="klein">Beispielwerte zur Inseratsqualität, kein Versprechen über den Verkauf.</p>
+        <p>Du siehst schwarz auf weiß, was sich durch den Boost verbessert hat: Titel, Text, erstes Foto, Laufzeit, Preisgeschichte. Dieselben Regeln wie der Sofort-Check oben, einmal auf dein altes Inserat und einmal auf die neue Fassung angewendet.</p>
+        <ul class="punkte">
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Punktestand vorher und nachher, 0 bis 100</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Jeder Hinweis erklärt: was er Interessenten gekostet hat und was der Boost daraus macht</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Punkte sagen etwas über die Inseratsqualität, nicht über den Verkauf</li>
+        </ul>
       </div>
-      <div class="ccard neu">
-        <span class="tag">Ab Vermarktungs-Boost</span>
+      <figure class="el">
+        <div class="buehne" data-wisch="rechts"><div class="innen"><img src="bilder/leistung-analyse.webp" alt="Beispielseite der Inseratsanalyse: 37 von 100 Punkten vor dem Boost, 88 danach, Tabelle mit Titel, Text, Foto, Laufzeit und Preis" width="1000" height="1415" loading="lazy" decoding="async"></div></div>
+        <figcaption>Seite 1 von 3 der Inseratsanalyse, Beispiel mit Musterdaten.</figcaption>
+      </figure>
+    </div>
+
+    <div class="zeile um">
+      <div class="text" data-reihe>
+        <p class="nr">Leistung 2 von 5 · Ab Vermarktungs-Boost</p>
         <h3>Individueller Besichtigungsleitfaden</h3>
-        <p>Kein Standard-PDF, sondern auf deine Immobilie zugeschnitten:</p>
-        <ul class="liste">
-          <li>Checkliste zur Vorbereitung der Immobilie</li><li>Empfohlener Ablauf der Besichtigung</li><li>Die wichtigsten Verkaufsargumente deiner Immobilie</li><li>Erwartbare kritische Käuferfragen mit Antwortvorschlägen</li><li>Fragen zur Qualifizierung der Interessenten</li><li>Feedbackbogen und Vorlage für die Nachricht danach</li>
+        <p>Kein Standard-PDF, sondern auf deine Immobilie zugeschnitten: Dauer je Termin, Hauptzielgruppe und Startpreis stehen oben drauf, danach geht es Schritt für Schritt durch die Besichtigung.</p>
+        <ul class="punkte">
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Checkliste zur Vorbereitung und empfohlener Ablauf</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Die Verkaufsargumente deiner Immobilie und die kritischen Käuferfragen mit Antworten</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Fragen zur Qualifizierung, Feedbackbogen und Nachricht danach</li>
         </ul>
       </div>
-      <div class="ccard neu">
-        <span class="tag">Ab Vermarktungs-Boost</span>
+      <figure class="el">
+        <div class="buehne" data-wisch="links"><div class="innen"><img src="bilder/leistung-leitfaden.webp" alt="Beispielseite des Besichtigungsleitfadens mit Dauer je Termin, Hauptzielgruppe, Startpreis und Checkliste zur Vorbereitung" width="1000" height="1415" loading="lazy" decoding="async"></div></div>
+        <figcaption>Seite 1 von 4 des Besichtigungsleitfadens, Beispiel mit Musterdaten.</figcaption>
+      </figure>
+    </div>
+
+    <div class="zeile">
+      <div class="text" data-reihe>
+        <p class="nr">Leistung 3 von 5 · Ab Vermarktungs-Boost</p>
         <h3>Dein 30-Tage-Vermarktungsplan</h3>
-        <p>Eine klare Strategie statt loser Empfehlungen, abgestimmt auf Immobilie, bisherige Laufzeit, Preis und dein Ziel.</p>
-        <ul class="steps">
-          <li><i>1</i><div><b>Woche 1 · Professioneller Neustart</b><span>Inserat optimieren, Fotos tauschen, Preis positionieren, Veröffentlichung vorbereiten.</span></div></li>
-          <li><i>2</i><div><b>Woche 2 · Reichweite aufbauen</b><span>Weitere Kanäle nutzen, Anfragen beantworten, erste Resonanz auswerten.</span></div></li>
-          <li><i>3</i><div><b>Woche 3 · Interessenten gewinnen</b><span>Besichtigungen durchführen, Rückmeldungen sammeln, offene Fragen klären.</span></div></li>
-          <li><i>4</i><div><b>Woche 4 · Ergebnisse bewerten</b><span>Vermarktungserfolg prüfen, Kaufangebote bewerten, Strategie nachschärfen.</span></div></li>
+        <p>Eine klare Strategie statt loser Empfehlungen, abgestimmt auf Immobilie, bisherige Laufzeit, Preis und dein Ziel. Vier Wochen, jede mit einem Ziel, jeder Schritt mit dem Warum.</p>
+        <ul class="punkte">
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Woche 1: professioneller Neustart als neues Inserat</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Woche 2 und 3: Reichweite aufbauen, Besichtigungen bündeln, Rückmeldungen sammeln</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Woche 4: ehrlich bewerten, Angebote prüfen, Strategie nachschärfen</li>
         </ul>
       </div>
-      <div class="ccard neu">
-        <span class="tag">Premium-Boost</span>
+      <figure class="el">
+        <div class="buehne" data-wisch="rechts"><div class="innen"><img src="bilder/leistung-plan.webp" alt="Beispielseite des 30-Tage-Vermarktungsplans mit Startpreis, bisheriger Laufzeit, Ziel in 30 Tagen, Zielgruppen und Woche 1" width="1000" height="1415" loading="lazy" decoding="async"></div></div>
+        <figcaption>Seite 1 von 3 des 30-Tage-Vermarktungsplans, Beispiel mit Musterdaten.</figcaption>
+      </figure>
+    </div>
+
+    <div class="zeile um">
+      <div class="text" data-reihe>
+        <p class="nr">Leistung 4 von 5 · Premium-Boost</p>
         <h3>Immobilien-Flyer mit QR-Code</h3>
-        <p>Druckfertiges PDF mit Foto, Eckdaten, Kaufpreis, Verkaufsargumenten, deinen Kontaktdaten und einem QR-Code zu deinem Inserat. Für den Bekanntenkreis, das schwarze Brett, die Nachbarschaft oder zum Weiterleiten.</p>
+        <p>Druckfertiges PDF mit deinem besten Foto, Eckdaten, Kaufpreis, Verkaufsargumenten und deinen Kontaktdaten. Der QR-Code führt direkt zu deinem Inserat. Für den Bekanntenkreis, das schwarze Brett, die Nachbarschaft oder zum Weiterleiten.</p>
+        <ul class="punkte">
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>A4 zum Aushängen und A5 zum Verteilen, in einer Datei</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dein Name und deine Telefonnummer, nicht unsere</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Druckfertig für den Copyshop oder den Drucker zu Hause</li>
+        </ul>
       </div>
-      <div class="ccard neu breit">
-        <span class="tag">Premium-Boost</span>
+      <figure class="el">
+        <div class="buehne" data-wisch="links"><div class="innen"><img src="bilder/leistung-flyer.webp" alt="Beispiel-Flyer: großes Foto, Titel, Eckdaten, Kaufpreis, Kontakt und QR-Code zum Inserat" width="1000" height="1415" loading="lazy" decoding="async"></div></div>
+        <figcaption>Flyer in A4, Beispiel mit Musterdaten.</figcaption>
+      </figure>
+    </div>
+
+    <div class="zeile">
+      <div class="text" data-reihe>
+        <p class="nr">Leistung 5 von 5 · Premium-Boost</p>
         <h3>Social-Media-Vermarktungspaket</h3>
-        <p>Keine Textideen, sondern fertige Werbemittel, die du direkt posten und verschicken kannst.</p>
-        <table class="formate">
-          <tr><td>Instagram-Beitrag</td><td>1 fertige Grafik mit Begleittext</td></tr>
-          <tr><td>Instagram-Story</td><td>3 Grafiken im Hochformat</td></tr>
-          <tr><td>Facebook</td><td>1 Immobiliengrafik mit Verkaufstext</td></tr>
-          <tr><td>WhatsApp-Status</td><td>2 fertige Grafiken</td></tr>
-          <tr><td>WhatsApp-Nachricht</td><td>Weiterleitbarer Immobilientext</td></tr>
-          <tr><td>Immobilien-Reel</td><td>Video im Hochformat aus deinen Fotos</td></tr>
-          <tr><td>Hashtags</td><td>Passend zu Immobilie und Region</td></tr>
-        </table>
+        <p>Keine Textideen, sondern fertige Werbemittel in den richtigen Größen, die du direkt posten und verschicken kannst. Alles aus deinen Fotos, mit deinem Kontakt.</p>
+        <ul class="punkte">
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Instagram-Beitrag mit Begleittext und drei Storys im Hochformat</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Facebook-Grafik, zwei WhatsApp-Status und eine Nachricht zum Weiterleiten</li>
+          <li><svg class="sym" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Immobilien-Reel im Hochformat aus deinen Fotos, Hashtags passend zu Immobilie und Region</li>
+        </ul>
       </div>
+      <figure class="el dia" role="group" aria-roledescription="Diashow" aria-label="Beispiel, wechselnde Ansichten: Instagram-Beitrag, Instagram-Story und WhatsApp-Status">
+        <div class="buehne" data-wisch="rechts"><div class="innen dia-innen">
+          <div class="dia-folie an"><img class="social" src="bilder/leistung-social-beitrag.webp" alt="Instagram-Beitrag: Foto, Titel, Eckdaten und Kaufpreis" width="720" height="900" loading="lazy" decoding="async"></div>
+          <div class="dia-folie" aria-hidden="true"><img class="social" src="bilder/leistung-social-story-1.webp" alt="Instagram-Story im Hochformat mit Titel und Kaufpreis" width="540" height="960" loading="lazy" decoding="async"></div>
+          <div class="dia-folie" aria-hidden="true"><img class="social" src="bilder/leistung-social-whatsapp.webp" alt="WhatsApp-Status: Kennst du jemanden, der sucht? mit Name und Telefonnummer" width="540" height="960" loading="lazy" decoding="async"></div>
+        </div></div>
+        <figcaption>Instagram-Beitrag, Story und WhatsApp-Status, Beispiel mit Musterdaten.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -1703,6 +1752,42 @@ html.js:not(.ruhig) .fz .held .karte > .innen{animation:ruhe 1.8s var(--sanft) .
   if(!("IntersectionObserver" in window)){document.querySelectorAll("[data-reihe]").forEach(zeigen);return}
   var b=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;zeigen(e.target);b.unobserve(e.target)})},{rootMargin:"0px 0px -12% 0px",threshold:.15});
   document.querySelectorAll("[data-reihe]").forEach(function(r){b.observe(r)});
+})();
+
+/* Fünf Leistungen: Bild wischt beim Scrollen herein (wie die sieben Phasen der Werkstattseite), Social-Dias alle 4 Sekunden */
+(function(){
+  var ruhig=document.documentElement.classList.contains("ruhig"), lz=document.querySelector(".lz"); if(!lz) return;
+  var mitMaus=matchMedia("(hover: hover)").matches;
+  lz.querySelectorAll(".dia").forEach(function(d){
+    var folien=d.querySelectorAll(".dia-folie"), n=0, uhr=null, sichtbar=false, drauf=false;
+    if(folien.length<2||ruhig) return;
+    function zeige(i){
+      var alt=folien[n]; n=(i+folien.length)%folien.length;
+      if(alt!==folien[n]){ alt.classList.add("geht"); clearTimeout(alt.weg); alt.weg=setTimeout(function(){alt.classList.remove("geht")},1600); }
+      folien.forEach(function(f,j){ f.classList.toggle("an",j===n); if(j===n) f.removeAttribute("aria-hidden"); else f.setAttribute("aria-hidden","true"); });
+    }
+    function takt(){ clearTimeout(uhr); if(sichtbar&&!drauf) uhr=setTimeout(function(){zeige(n+1);takt()},4000); }
+    if(mitMaus){ d.addEventListener("mouseenter",function(){drauf=true;takt()}); d.addEventListener("mouseleave",function(){drauf=false;takt()}); }
+    if("IntersectionObserver" in window) new IntersectionObserver(function(es){es.forEach(function(e){sichtbar=e.isIntersecting;takt()})},{threshold:.55}).observe(d); else { sichtbar=true; takt(); }
+  });
+  var karten=Array.prototype.slice.call(lz.querySelectorAll("[data-wisch]"));
+  if(ruhig||!karten.length) return;
+  var stand=karten.map(function(){return 0}), laeuft=false;
+  function zeichnen(){
+    laeuft=false; var vh=innerHeight;
+    karten.forEach(function(b,i){
+      if(stand[i]>=1) return;
+      var r=b.getBoundingClientRect(), p=Math.max(0,Math.min(1,(vh*.96-r.top)/(vh*.52)));
+      if(p<=stand[i]) return;
+      stand[i]=p;
+      var e=1-Math.pow(1-p,3), rest=((1-e)*100).toFixed(2)+"%", ri=b.getAttribute("data-wisch");
+      b.style.clipPath="inset("+(ri==="links"?"0 "+rest+" 0 0":"0 0 0 "+rest)+" round 22px)";
+      b.firstElementChild.style.transform="scale("+(1.06-.06*e).toFixed(4)+")";
+      if(p>=1){ b.style.clipPath="none"; b.firstElementChild.style.transform="none"; }
+    });
+  }
+  function anstossen(){ if(!laeuft){ laeuft=true; requestAnimationFrame(zeichnen); } }
+  addEventListener("scroll",anstossen,{passive:true}); addEventListener("resize",anstossen); anstossen();
 })();
 
 /* Navigation: Schatten beim Scrollen, Menü nach Klick schließen */
