@@ -1270,6 +1270,9 @@ html.js:not(.ruhig) .lz [data-wisch] > .innen{transform:scale(1.06)}
   .pt i{width:30px;height:30px;font-size:14px}
 }
 
+/* Honigtopf im Bestellformular: Menschen sehen das Feld nicht, Roboter füllen es aus (17.12.2026) */
+.bestell .honig{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
 </style>
 <script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("ruhig");</script>
 </head>
@@ -1703,6 +1706,7 @@ html.js:not(.ruhig) .lz [data-wisch] > .innen{transform:scale(1.06)}
           <div class="fld"><label for="bPreis">Aktueller Angebotspreis *</label><input class="in" id="bPreis" name="preis" inputmode="numeric" required placeholder="z. B. 450.000"></div>
           <div class="fld"><label for="bOnline">Online seit</label><select class="in" id="bOnline" name="online_seit"><option>Weniger als 4 Wochen</option><option>1 bis 3 Monate</option><option>3 bis 6 Monate</option><option>Länger als 6 Monate</option></select></div>
           <div class="fld full"><label for="bMsg">Was dich stört, optional</label><textarea class="in" id="bMsg" name="nachricht" placeholder="Zu wenige Anfragen, die falschen Interessenten, Besichtigungen ohne Rückmeldung …"></textarea></div>
+          <div class="fld full honig" aria-hidden="true"><label for="bFirma">Firma</label><input class="in" id="bFirma" name="firma" tabindex="-1" autocomplete="off"></div>
           <input type="hidden" name="produkt" id="bProdukt" value="FAIRkaufsBOOST Vermarktungs-Boost · 49,90 € inkl. MwSt.">
           <input type="hidden" name="_subject" id="bBetreff" value="Bestellung FAIRkaufsBOOST: Vermarktungs-Boost (49,90 €)">
         </div>
@@ -1831,12 +1835,19 @@ html.js:not(.ruhig) .lz [data-wisch] > .innen{transform:scale(1.06)}
 })();
 
 /* Bestellung: an Formspree senden, Danke im Formular zeigen */
+var CRM_BESTELLUNG="https://app.fairkaufswerkstatt.de/api/boost/bestellung";
 (function(){
   var form=document.getElementById("bestellForm"); if(!form) return;
   form.addEventListener("submit",function(e){
     e.preventDefault();
     if(!form.checkValidity()){ form.reportValidity(); return; }
     var knopf=form.querySelector("button[type=submit]"); knopf.disabled=true; knopf.textContent="Wird gesendet …";
+    /* Dieselben Angaben gehen seit 17.12.2026 auch ins CRM (Bereich Boost, Bestelleingang). Formspree bleibt als
+       Sicherung; klappt der CRM-Weg nicht, merkt die Bestellerin nichts davon. */
+    try{
+      var daten={}; new FormData(form).forEach(function(v,k){ if(k.charAt(0)!=="_") daten[k]=v; });
+      fetch(CRM_BESTELLUNG,{method:"POST",mode:"cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(daten),keepalive:true}).catch(function(){});
+    }catch(err){}
     fetch(form.action,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}})
       .then(function(r){ if(!r.ok) throw new Error(r.status); form.classList.add("fertig"); form.scrollIntoView({behavior:"smooth",block:"center"}); })
       .catch(function(){ knopf.disabled=false; knopf.textContent="Zahlungspflichtig bestellen"; alert("Das hat gerade nicht geklappt. Schreib uns bitte kurz an info@fairkaufswerkstatt.de oder per WhatsApp."); });
